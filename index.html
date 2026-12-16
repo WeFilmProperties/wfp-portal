@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>We Film Properties</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Share+Tech+Mono&display=swap">
+<style>
+/* VOICE: We Film Properties house style, quiet warm charcoal with one orange glow.
+   IDEA: a studio front door with two doors through it.
+   LAYOUT: brand at top, two big floating tiles, a small clock. */
+:root{color-scheme:dark;--bg:#100d0b;--panel:#17130f;--panel-2:#1d1713;--line:#2a221c;--line-2:#342a22;--ink:#f4ede7;--muted:#9c8f85;--dim:#6b6058;--accent:#ff8a3d;--accent-2:#e8661c;--accent-soft:rgba(255,138,61,.13);--accent-line:rgba(255,138,61,.4);
+--sans:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--mono:"Share Tech Mono",ui-monospace,Menlo,monospace}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100vh;background:radial-gradient(1200px 600px at 50% -10%,rgba(255,138,61,.08),transparent 60%),var(--bg);color:var(--ink);font:15px/1.5 var(--sans);display:flex;flex-direction:column}
+.wrap{width:100%;max-width:1040px;margin:0 auto;padding:clamp(28px,6vw,80px) max(4vw,18px) 48px;flex:1;display:flex;flex-direction:column}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;font:700 16px var(--sans);letter-spacing:.01em}
+.clock{font:15px var(--mono);color:var(--muted)}
+h1{font:700 clamp(32px,5vw,52px)/1.05 var(--sans);letter-spacing:-.03em;margin:clamp(40px,8vw,96px) 0 10px;text-wrap:balance}
+h1 span{color:var(--accent)}
+.sub{color:var(--muted);margin:0 0 clamp(32px,5vw,56px);font-size:16px}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,3vw,32px)}
+.tile{display:flex;flex-direction:column;gap:14px;text-decoration:none;color:var(--ink);background:linear-gradient(180deg,var(--panel-2),var(--panel));border:1px solid var(--line-2);border-radius:20px;padding:clamp(24px,3vw,34px);min-height:240px;box-shadow:inset 0 1px 0 rgba(255,255,255,.03),0 30px 60px -30px #000;transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+.tile:hover,.tile:focus-visible{border-color:var(--accent);box-shadow:0 0 34px -10px rgba(255,138,61,.45),0 30px 60px -30px #000;outline:none}
+@media(prefers-reduced-motion:no-preference){.tile:hover{transform:translateY(-4px)}}
+.ic{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;background:var(--accent-soft);color:var(--accent)}
+.ic svg{width:26px;height:26px}
+.tile h2{margin:auto 0 0;font:700 24px/1.2 var(--sans);letter-spacing:-.01em}
+.tile p{margin:0;color:var(--muted)}
+.go{font:600 14px var(--sans);color:var(--accent)}
+.links{display:flex;gap:18px;flex-wrap:wrap;margin-top:clamp(28px,4vw,44px)}
+.links a{color:var(--muted);text-decoration:none;font-size:14px;border-bottom:1px solid var(--line-2)}
+.links a:hover{color:var(--accent)}
+@media(max-width:680px){.tiles{grid-template-columns:minmax(0,1fr)}.tile{min-height:190px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><path d="M4 4h24v12L16 22H4z" fill="#ff8a3d"/><path d="M4 22h12l-8 7H4z" fill="#e8661c"/></svg>We Film Properties</div>
+    <div class="clock" id="clock"></div>
+  </header>
+  <h1 id="hello">Good day, <span>Sam</span>.</h1>
+  <p class="sub">Book a shoot, or move a house through to delivery.</p>
+  <main class="tiles">
+    <a class="tile" href="https://claude.ai/artifact/7SDxZgRwLC7REBgn4N2T9G">
+      <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="13" height="11" rx="2"/><path d="M16 11l5-3v9l-5-3z"/></svg></div>
+      <h2>Shoot Booker</h2>
+      <p>Add a new shoot. It makes the Notion card and the Dropbox folders.</p>
+      <span class="go">Open →</span>
+    </a>
+    <a class="tile" href="https://claude.ai/artifact/X45cvVVicLERmHDtSofcW1">
+      <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 12l3 3 5-6"/></svg></div>
+      <h2>Project Progress</h2>
+      <p>Tick each house through import, edit, delivery and invoice.</p>
+      <span class="go">Open →</span>
+    </a>
+  </main>
+  <nav class="links" aria-label="Other links">
+    <a href="https://app.notion.com/p/3572e579a0c5808ab96fee217360ae39" target="_blank" rel="noopener">Notion projects board</a>
+    <a href="https://www.dropbox.com/home/Sam%20Bebbington/Projects" target="_blank" rel="noopener">Dropbox projects</a>
+    <a href="https://go.xero.com/AccountsReceivable/Search.aspx?invoiceStatus=INVOICESTATUS%2FDRAFT" target="_blank" rel="noopener">Xero drafts</a>
+  </nav>
+</div>
+<script>
+const c=document.getElementById("clock"),h=document.getElementById("hello");
+function tick(){const d=new Date();c.textContent=d.toLocaleDateString("en-GB",{weekday:"short",day:"numeric",month:"short"})+" · "+d.toLocaleTimeString("en-GB",{hour:"2-digit",minute:"2-digit"});const hr=d.getHours();h.innerHTML=(hr<12?"Good morning":hr<18?"Good afternoon":"Good evening")+', <span>Sam</span>.'}
+tick();setInterval(tick,30000);
+</script>
+</body>
+</html>
